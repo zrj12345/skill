@@ -51,6 +51,14 @@ def resolve_kb(kb):
             if parent == cur:
                 break
             cur = parent
+
+    known_paths = [
+        r"D:\BaiduNetdiskDownload\出海seo资源分享V1.0",
+    ]
+    for candidate in known_paths:
+        if has_index(candidate):
+            return candidate
+
     return kb
 
 

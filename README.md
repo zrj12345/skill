@@ -17,6 +17,8 @@ This repository collects a set of Codex skills and their supporting files.
 
 - `skills/chuhai-seo-keyword`
 - `skills/x-dev-tweet-writer`
+- `skills/overseas-cloudflare-dokploy-deploy`
+- `skills/web-darkmode-i18n-guard`
 
 ## Notes
 
