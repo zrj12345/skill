@@ -16,6 +16,8 @@ This repository collects a set of Codex skills and their supporting files.
 - `skills/micro-drama-app-ui`
 
 - `skills/chuhai-seo-keyword`
+- `skills/x-dev-tweet-writer`
+
 ## Notes
 
 - `skills/yuque/.env` is intentionally not committed.
