@@ -19,6 +19,7 @@ This repository collects a set of Codex skills and their supporting files.
 - `skills/x-dev-tweet-writer`
 - `skills/overseas-cloudflare-dokploy-deploy`
 - `skills/web-darkmode-i18n-guard`
+- `skills/indie-demand-hunter`
 
 ## Notes
 
