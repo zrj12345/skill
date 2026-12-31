@@ -131,7 +131,7 @@ Before writing database schemas, auth, or complex backends:
 
 ## Scope Boundaries & Gotchas
 
-- Route personal-voice drafting/rewriting to `match-my-writing-style`, multi-advisor strategic panels to `get-more-perspectives`, pre-meeting briefs to `prep-for-meetings`, and energy-based task triage to `focus-my-energy`.
+- Route personal-voice drafting/rewriting to `match-my-writing-style`, multi-advisor strategic panels to `get-more-perspectives`, pre-meeting briefs to `prep-for-meetings`, energy-based task triage to `focus-my-energy`, deep vertical-community buyer hunting / Feishu radar setups to `indie-demand-hunter`, and cold-start directory/backlink launch kits to `indie-cold-start-backlinks`.
 - **Plain summarization vs. ideation:** If the user only wants a TL;DR or translation, summarize directly instead of forcing Mode A or Mode C.
 - **No fabricated threads or stats:** In Mode C, if live search wasn't run or returned no recent threads, say so clearly and output concrete search queries rather than inventing fake Reddit posts or scores.
 - **Defensible contrarianism (Mode A):** Never generate inflammatory, unsafe, or factually false claims just to be contrarian.

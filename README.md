@@ -14,6 +14,7 @@ This repository collects a set of Codex skills and their supporting files.
 - `skills/codex-home-cleanup`
 - `skills/iot-site-detail-integration`
 - `skills/micro-drama-app-ui`
+- `skills/soft-copyright-material`
 
 - `skills/chuhai-seo-keyword`
 - `skills/x-dev-tweet-writer`
@@ -21,6 +22,8 @@ This repository collects a set of Codex skills and their supporting files.
 - `skills/web-darkmode-i18n-guard`
 - `skills/indie-demand-hunter`
 - `skills/generate-fresh-ideas`
+- `skills/indie-cold-start-backlinks`
+- `skills/windows-long-image-ocr`
 
 ## Notes
 

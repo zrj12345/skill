@@ -69,6 +69,18 @@ Identify which mode matches the user's goal (or combine Mode A and Mode C when e
    - Lead publicly with 100% working front-door assets (browser-local utilities, calculators, linters, troubleshooting guides).
    - Put an honest buffer in front of unfinished backend flows: either replace live checkout/console CTAs with an **Early Access intake** (collect email + volume + primary pain) or label the app clearly as an **Interactive Beta Sandbox**. Never let visitors hit fake stub data or unhandled live API errors unexpectedly.
 
+5. **Win against open-source / self-hosted competitors (4 positioning wedges):**
+   - Never fight OSS tools or `$9–$12/mo` raw wrappers on bare plumbing price. Let hobbyist self-hosters use OSS; sell to the 85%+ commercial buyers who will not maintain Docker/Supabase/webhooks.
+   - Differentiate on: **(1) Turnkey zero-ops setup**, **(2) Business-layer outcomes** (rate-limit/cooldown guardrails, cost-spike alerts, compliance linters, client-ready PDFs), **(3) 100% local/offline privacy** (zero cloud upload for sensitive files), and **(4) Localized concierge onboarding** (e.g., selling a **software + one-time setup bundle** to SMBs for fast first cash flow).
+
+### Vertical Community Directory (Starting Points Beyond `r/SaaS`)
+
+Pick communities matching the target buyer's job function, and pair with `site:reddit.com/r/...` + Google's `Past week` filter for fast manual scans:
+- **E-commerce & Ad Operators:** `r/shopify`, `r/ecommerce`, `r/woocommerce`, `r/dropshipping`, `r/FulfillmentByAmazon`, `r/FacebookAds`, `r/DigitalMarketing`, Shopify Community (`community.shopify.com`)
+- **Finance, Billing & Small Business Ops:** `r/Bookkeeping`, `r/smallbusiness`, `r/stripe`, `r/Entrepreneur`
+- **Automation, Messaging & API Buyers:** `r/n8n`, `r/Make`, `r/zapier`, `r/WhatsappBusinessAPI`, `r/selfhosted`, n8n Community (`community.n8n.io`), Meta Developer Community Forum
+- **Chinese Cross-Border & Indie Channels (Fastest First Revenue for CN Builders):** Xiaohongshu (search incumbent pain / ban / pricing keywords), CN X (cross-border / indie dev circles), V2EX, cross-border seller forums
+
 ### Mode C: 7-Day Pre-Code Validation Plan
 
 When the user picks 1-2 shortlisted demands, generate a concrete 7-day execution plan with zero backend coding:
@@ -82,8 +94,10 @@ When the user picks 1-2 shortlisted demands, generate a concrete 7-day execution
 
 When the user wants weekly automation:
 
-- **Scheduled AI Task:** Provide a reusable weekly prompt with fixed subreddit/forum targets, the 20-point rubric, cross-week diff instructions ("highlight newly emerged or rising pain points; reply 'No new high-intent leads this week' if none score >= 12"), and the strict "drafts only, never auto-post" rule.
-- **Self-Hosted Cron + Webhook (Feishu / Slack / Telegram):** Explain the required bot setup (group custom bot, keyword or HMAC signature security, webhook URL stored strictly in server `.env`, never committed to Git) and separate data collection from human-approved outreach.
+- **Scheduled AI Task (e.g., Gemini Scheduled Tasks):** Provide a reusable weekly prompt with fixed subreddit/forum targets, the 20-point rubric, cross-week diff instructions ("highlight newly emerged or rising pain points; reply 'No new high-intent leads this week' if none score >= 12"), and the strict "drafts only, never auto-post" rule. Note capability boundaries clearly: strong on Reddit and public forums via Search, weaker on real-time X firehose, cannot directly send HTTP POST webhooks to Feishu/Slack, and runs best off-peak (e.g., Monday 08:00 local time) to conserve usage limits.
+- **Self-Hosted VPS Cron + Feishu/Slack/Telegram Webhook (Zero Quota Limit):**
+  - Fetch public Reddit `.json`/`.rss` endpoints on a schedule, deduplicate against prior state, score/filter, and POST a structured card/digest to a webhook.
+  - **Feishu Custom Bot setup checklist:** Create a dedicated group chat (Feishu custom bots cannot be added to 1:1 DMs) → Group Settings (`...`) → Group Bots → Add Custom Bot → enable **Custom Keyword** or **HMAC-SHA256 Signature (`Secret`)** → copy the `https://open.feishu.cn/open-apis/bot/v2/hook/...` URL into server `.env` only (never commit URLs or secrets to Git). Use Feishu Open Platform apps only later if writing records into Feishu Bitable CRM.
 
 ## Output Format
 

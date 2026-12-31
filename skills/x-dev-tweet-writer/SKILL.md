@@ -61,6 +61,20 @@ Deliver a ready-to-tweak package so the user can finish and publish within 15 mi
 3. **一楼评论区补充 (仅在需要时提供)**: Place external links, extra technical context, or a follow-up question here.
 4. **1 分钟微调提示**: Point out 1-2 placeholders or phrasing spots the user should swap with their real numbers or personal habit so it sounds unmistakably theirs.
 
+### 5. X Growth & Monetization Guardrails (2026 Rules)
+
+Apply these rules whenever the user asks about X monetization eligibility, account growth strategy, or buying X Premium:
+
+- **Distinguish the two official programs clearly:**
+  - **Original Content Rewards (replaced legacy ad-revenue sharing in Sep 2026):** Requires a paid **X Premium / Premium+ / Business** subscription (**Basic tier does NOT qualify**), **500 verified (blue-check) followers**, and **500,000 verified Home Timeline impressions within 90 days**. **Replies do NOT count toward impressions**—only original posts seen (≥50% in viewport) by verified users on the Home Timeline count.
+  - **Creator Subscriptions:** Higher bar—paid X Premium+, **2,000 verified followers**, **5M organic impressions in 3 months**, and active in the past 30 days.
+- **Hidden eligibility & ban traps:** Account must be ≥3 months old with complete profile, verified email, and 2FA. Avoid engagement bait, follow-for-follow pods, unoriginal scraping, auto-posting bots, and meta-posts about "how to hit 500k impressions / sharing payout screenshots" (these disqualify eligibility).
+- **Correct cold-start sequence ("Two Birds, One Stone"):**
+  1. Do **not** buy X Premium before proving 7–14 days of consistent posting on a free account.
+  2. Split tactics by objective: use **early (<30 min) substantive replies under mid-tier blue-check peers** purely to earn profile visits and **verified followers** (even though replies don't add to the 500k impression counter); rely on **original posts with sharp opening hooks, dense visuals/clips, and zero main-post external links** to earn Home Timeline impressions.
+  3. For globally universal dev/SaaS pain points (pricing changes, API errors, free browser tools), consider posting short **English or bilingual** versions to tap a much larger blue-check audience pool.
+  4. Treat X platform payouts as a side bonus (payouts still require KYC and regional X Money / Stripe eligibility); direct software, micro-tool, or setup-service revenue has **zero platform threshold**.
+
 ## Gotchas
 
 - **Do not sound like AI**: Avoid symmetrical three-part slogans, excessive emojis (0-1 max, or none), and neat motivational endings. Real developers leave slightly raw edges.

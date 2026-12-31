@@ -60,3 +60,20 @@ Run live checks without disabling TLS verification (`curl.exe --noproxy '*'`):
 2. `HEAD` / request with `Origin: https://app.<domain>` returns matching `Access-Control-Allow-Origin`.
 3. Auth + protected DB read (e.g., session creation + list endpoint) returns HTTP `200` with persisted data.
 4. All production frontend and backend URLs return HTTP `200`.
+
+## 5. Post-Deploy Cloudflare Hygiene, Git 443 Push & DB Seed Sync
+
+1. **Cloudflare Web Analytics (New UI Path):**
+   - Located under **Observability → Data & Analytics (`数据分析`) → Web Analytics** (or press `Ctrl+K` → search `Web Analytics`; do not confuse with Tunnels).
+   - Add **Hostname filters** (`<domain>` vs. `app.<domain>`) so console testing does not pollute SEO landing metrics.
+2. **Free Email Routing & `www` Redirect:**
+   - Enable **Cloudflare Email Routing** for `support@`, `billing@`, and `privacy@` so domain contact addresses never bounce during directory reviews or user inquiries.
+   - Add a proxied `www` CNAME pointing to root + a **Redirect Rule** (`www → root`, 301 permanent).
+3. **Cloudflare SEO Guardrails:**
+   - Turn **Crawler Hints** ON (**Caching → Configuration**).
+   - Keep free-tier **Bot Fight Mode** OFF (can inadvertently block search crawlers or webhooks) and **Cloudflare Access** OFF on public SEO domains.
+4. **GitHub Push over Port 443 & Rebase Safety:**
+   - When SSH port `22` is blocked or unstable behind local Windows proxies, push via `ssh://git@ssh.github.com:443/<owner>/<repo>.git`.
+   - Always `fetch` and `rebase` before pushing if server/CI commits exist on `main`; re-run both frontend SSG/SEO audits and backend `tsc`/E2E tests after rebasing, and double-check locale fallback paths (`'/'` vs. `'/en/'`) if root routing changed remotely.
+5. **Idempotent Reference Table Seeds:**
+   - For PostgreSQL reference tables (such as pricing rate cards) updated via backend startup seeds, use `ON CONFLICT (...) DO UPDATE` instead of `DO NOTHING` so redeploying the container refreshes production rates automatically.
